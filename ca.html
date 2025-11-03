@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C.A. — Controle Aplicado</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            line-height: 1.6;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        header {
+            background-color: #1a1a2e;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #162447;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 15px 20px;
+            display: block;
+            transition: background 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #1f4068;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #1a1a2e;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+
+        footer {
+            background-color: #1a1a2e;
+            color: #fff;
+            text-align: center;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+
+        /* Botão voltar ao topo */
+        #topBtn {
+            display: none;
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            z-index: 99;
+            border: none;
+            outline: none;
+            background-color: #1f4068;
+            color: white;
+            cursor: pointer;
+            padding: 12px 16px;
+            border-radius: 8px;
+            font-size: 16px;
+        }
+
+        #topBtn:hover {
+            background-color: #162447;
+        }
+
+        a {
+            text-decoration: none;
+            color: #162447;
+        }
+
+        a:hover {
+            color: aqua;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>C.A.</h1>
+        <p>Controle Aplicado — Diretoria de Organização e Auditoria</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Início</a>
+        <a href="#overview">Visão Geral</a>
+        <a href="#responsibilities">Responsabilidades</a>
+        <a href="#protocols">Protocolos</a>
+        <a href="#contact">Contato</a>
+    </nav>
+
+    <section id="overview">
+        <h2>Visão Geral</h2>
+        <p>
+            A <strong>C.A.</strong> (Controle Aplicado) é a diretoria da A.R.I.S. responsável por organizar, centralizar e auditar os processos internos e externos da organização. Atua garantindo que todas as operações, fluxos e registros sejam eficientes, monitorados e compatíveis com os padrões estabelecidos.
+        </p>
+    </section>
+
+    <section id="responsibilities">
+        <h2>Responsabilidades</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Gestão de Processos</h3>
+                <p>Organizar fluxos de trabalho, registros e operações para otimizar eficiência e controle interno.</p>
+            </div>
+            <div class="card">
+                <h3>Auditoria e Monitoramento</h3>
+                <p>Supervisionar atividades de todas as divisões da A.R.I.S., garantindo conformidade e relatórios precisos.</p>
+            </div>
+            <div class="card">
+                <h3>Centralização de Informações</h3>
+                <p>Manter registros, indicadores e relatórios de desempenho acessíveis para análise estratégica.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="protocols">
+        <h2>Protocolos</h2>
+        <p>
+            Todos os processos da C.A. seguem protocolos rigorosos de auditoria, registro e supervisão. Cada operação é documentada, analisada e validada, assegurando controle total sobre os projetos e divisões da A.R.I.S., em conjunto com a diretoria de Ética Aplicada (E.A.).
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2>Contato</h2>
+        <p>Para mais informações, entre em contato pelo e-mail: <strong>po.choaris333@gmail.com</strong></p>
+    </section>
+
+    <footer>
+        <p>© 2025 A.R.I.S. — Todos os direitos reservados</p>
+    </footer>
+
+    <button onclick="topFunction()" id="topBtn" title="Voltar ao topo">↑</button>
+
+    <script>
+        // Botão voltar ao topo
+        var topButton = document.getElementById("topBtn");
+
+        window.onscroll = function() {scrollFunction()};
+
+        function scrollFunction() {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                topButton.style.display = "block";
+            } else {
+                topButton.style.display = "none";
+            }
+        }
+
+        function topFunction() {
+            document.body.scrollTop = 0;
+            document.documentElement.scrollTop = 0;
+        }
+    </script>
+
+</body>
+</html>
